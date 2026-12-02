@@ -1,19 +1,19 @@
 # Agent Skills
 
-Reusable instructions for the things you keep asking an AI agent to do. Start a lesson from the basics, check a code recommendation against the repository, or give a piece of writing the voice of a FromSoftware game.
+Reusable instructions for AI agents. The examples below show what you can ask each skill to do.
 
 ## Skills
 
-| Skill | What it does | Try asking |
+| Skill | What it does | Example prompt |
 | --- | --- | --- |
-| [first-principles-tutor](first-principles-tutor/) | Builds a concept from a concrete problem and checks your understanding with a follow-up question. | “Why do databases use B+ trees for indexes? Start with a table and a lookup.” |
+| [first-principles-tutor](first-principles-tutor/) | Starts with a concrete problem and explains why the solution works. In an interactive lesson, it asks a question to check what you understood. | “Why do databases use B+ trees for indexes? Start by showing me what happens when I look up one row.” |
 | [fromsoft-flavor](fromsoft-flavor/) | Rewrites text as a FromSoftware item description, NPC dialogue, or player message. | “Rewrite this changelog entry as an Elden Ring item description.” |
-| [ground-the-rec](ground-the-rec/) | Checks existing code, repository rules, dependency versions, and failure cases before proposing or implementing a change. | “Before recommending a library, check what we already use and which version is installed.” |
+| [ground-the-rec](ground-the-rec/) | Checks how the repository handles similar changes, what its rules say, which dependency versions it uses, and what could fail. It does this before recommending or making a change. | “Before you recommend a library, check what we already use and which version we have installed.” |
 
 ## Installation
 
 1. Clone or download this repository.
-2. Copy the skill folder you want into your agent’s skills directory, or create a symbolic link to it. Check your agent’s documentation for the directory path.
-3. Invoke the skill by name using your agent’s usual syntax, or start with an example request from the table.
+2. Find the skills directory in your agent’s documentation. Copy the whole skill folder there or create a symlink to it.
+3. Ask for the skill by name using your agent’s syntax, or try one of the example prompts above.
 
-Keep each skill folder intact. It contains a `SKILL.md` with the instructions and may include a `references/` directory with supporting material.
+Each skill folder contains a `SKILL.md` with instructions. Some also include supporting files in `references/`.
