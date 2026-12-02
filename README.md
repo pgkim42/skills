@@ -1,31 +1,19 @@
-# skills
+# Agent Skills
 
-에이전트 스킬 모음입니다. 각 폴더가 하나의 스킬입니다.
+Reusable instructions for the things you keep asking an AI agent to do. Start a lesson from the basics, check a code recommendation against the repository, or give a piece of writing the voice of a FromSoftware game.
 
-## 설치
+## Skills
 
-스킬 폴더를 에이전트 스킬 디렉터리에 복사하거나 심볼릭 링크하세요.
+| Skill | What it does | Try asking |
+| --- | --- | --- |
+| [first-principles-tutor](first-principles-tutor/) | Builds a concept from a concrete problem and checks your understanding with a follow-up question. | “Why do databases use B+ trees for indexes? Start with a table and a lookup.” |
+| [fromsoft-flavor](fromsoft-flavor/) | Rewrites text as a FromSoftware item description, NPC dialogue, or player message. | “Rewrite this changelog entry as an Elden Ring item description.” |
+| [ground-the-rec](ground-the-rec/) | Checks existing code, repository rules, dependency versions, and failure cases before proposing or implementing a change. | “Before recommending a library, check what we already use and which version is installed.” |
 
-```bash
-# Grok
-ln -s "$PWD/<skill-name>" ~/.grok/skills/<skill-name>
+## Installation
 
-# Claude Code
-ln -s "$PWD/<skill-name>" ~/.claude/skills/<skill-name>
-```
+1. Clone or download this repository.
+2. Copy the skill folder you want into your agent’s skills directory, or create a symbolic link to it. Check your agent’s documentation for the directory path.
+3. Invoke the skill by name using your agent’s usual syntax, or start with an example request from the table.
 
-## 스킬
-
-| 이름 | 설명 |
-| --- | --- |
-| [first-principles-tutor](first-principles-tutor/) | 기초 사실에서 출발해 개념이 왜 필요한지 설명하고 질문으로 이해 확인하기 |
-| [fromsoft-flavor](fromsoft-flavor/) | 프롬소프트웨어 아이템 설명 / NPC / 플레이어 메시지 말투로 다시 쓰기 |
-| [ground-the-rec](ground-the-rec/) | 추천·구현 전에 이 레포에 맞는지, 구버전이 아닌지, 패스를 봤는지 통과시키기 |
-
-## 레이아웃
-
-```
-<skill-name>/
-  SKILL.md          # 스킬 본문 (frontmatter + 지침)
-  references/       # 선택. 예제·참고 자료
-```
+Keep each skill folder intact. It contains a `SKILL.md` with the instructions and may include a `references/` directory with supporting material.
